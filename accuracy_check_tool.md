@@ -20,3 +20,14 @@
 |---|---|---|
 |1D-PDR|Sampling data, beacon location|NavCog log|
 |2D(-PDR)|Sampling data, beacon location, [map image (including wall)]|NavCog log|
+
+
+### How to use
+* $open ble-cpp/localization-library/localization-library.xcodeproj
+* Run localization-library-logplay scheme on Xcode with adding the following five command line options to Arguments Passed on Launch drop-down in Arguments tub.
+  * -t TRAINING_DATA_CSV_PATH
+  * -b BEACON_POSITION_CSV_PATH
+  * -m MAP_IMAGE_PATH
+  * -l NAVCOG_LOG_FILE_PATH
+  * -o RESULT_OUTPUT_FILE_PATH
+* Localization results are saved to RESULT_OUTPUT_FILE_PATH.
