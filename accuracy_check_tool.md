@@ -31,3 +31,5 @@
   * -l NAVCOG_LOG_FILE_PATH
   * -o RESULT_OUTPUT_FILE_PATH
 * Localization results are saved to RESULT_OUTPUT_FILE_PATH.
+
+*Currently, the log player only supports simple map data on which a user does not need to define coordinate systems.
