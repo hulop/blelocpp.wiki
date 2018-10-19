@@ -1,6 +1,7 @@
+** This is too old **
 
 |Localization Mode|Evaluation Mode|Description|
-|---|---|---|---|
+|---|---|---|
 |1D|Stateless|[tool](https://github.com/hulop/NavCogMapEditor/tree/master/tools)|
 |1D|Stateful|N/A|
 |1D-PDR|Stateless|no plan|
